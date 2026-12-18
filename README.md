@@ -6,7 +6,7 @@ It follows the Mac: light and dark appearance, `~/Library` folders, the Trash, F
 
 ## Download
 
-Get `MacosUtils-<version>-osx-arm64.zip` (Apple silicon) or `-osx-x64.zip` (Intel) from the [latest release](https://github.com/anilkay/MacosUtils/releases/latest), unzip it and drag `MacosUtils.app` to Applications. It is self-contained, so no .NET install is needed. `MacosUtils-cli-<version>-<rid>.tar.gz` holds the `mutils` command-line tool.
+Get `MacosUtils-<version>-osx-arm64.zip` from the [latest release](https://github.com/anilkay/MacosUtils/releases/latest), unzip it and drag `MacosUtils.app` to Applications. It runs on Apple silicon Macs (M1 and later); there is no Intel build. It is self-contained, so no .NET install is needed. `MacosUtils-cli-<version>-osx-arm64.tar.gz` holds the `mutils` command-line tool.
 
 The app is signed ad hoc (no Apple Developer account), not notarized. Allow it once, either in System Settings › Privacy & Security › "Open Anyway", or:
 

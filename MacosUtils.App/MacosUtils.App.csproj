@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <!--
-    The Avalonia desktop app. Built for macOS (osx-arm64 / osx-x64, packaged as MacosUtils.app by
+    The Avalonia desktop app. Built for macOS on Apple silicon (osx-arm64, packaged as MacosUtils.app by
     macOS/package-app.sh); it also starts on Windows and Linux for development, where the
     Mac-only screens say so instead of showing data.
   -->

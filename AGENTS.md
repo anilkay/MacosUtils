@@ -69,7 +69,7 @@ MacosUtils.Tests/
 
 `MacosUtils.App/macOS/package-app.sh <publish> <version> <out>` builds `MacosUtils.app`: Info.plist (version filled by `plutil`), `AppIcon.icns` from `assets/logo` (PNG up to 256 px, `rsvg-convert` from `logo.svg` above), then ad-hoc signs every file under `Contents/MacOS` except the main executable, then the bundle. `.NET` assemblies count as code, and `codesign --deep` on the bundle fails otherwise. Zip with `ditto -c -k --keepParent` (plain `zip` can drop the extended-attribute signatures). Keep the script LF and executable (`git update-index --chmod=+x`); workflows call it with `bash` so a lost bit cannot break CI.
 
-Releasing: `.\release.ps1 X.Y.Z` pushes the tag; `release.yml` builds `osx-arm64` and `osx-x64` (both on `macos-latest`; the Intel build is cross-published and not launched in CI).
+Releasing: `.\release.ps1 X.Y.Z` pushes the tag; `release.yml` builds `osx-arm64` only on `macos-latest`; there is no Intel (`osx-x64`) build any more. The Intel code paths (Homebrew in `/usr/local`, Intel battery keys) stay, since they also describe an Intel Homebrew under Rosetta.
 
 ## Adding a new utility
 

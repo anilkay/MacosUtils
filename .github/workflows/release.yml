@@ -1,7 +1,7 @@
 name: release
 
 # Push a tag such as v0.0.1 to build, test and publish a release: the app as a zipped .app bundle
-# and the mutils command-line tool, each for Apple silicon (osx-arm64) and Intel (osx-x64).
+# and the mutils command-line tool, for Apple silicon (osx-arm64) only.
 on:
   push:
     tags: ['v*']
@@ -23,8 +23,7 @@ jobs:
     needs: test
     strategy:
       matrix:
-        rid: [osx-arm64, osx-x64]
-    # Both architectures are published on the Apple silicon runner (cross-publishing works).
+        rid: [osx-arm64]
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v5

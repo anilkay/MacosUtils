@@ -6,8 +6,8 @@
     Checks that you are on an up-to-date, clean main branch and that the tag
     does not exist yet, then creates an annotated tag and pushes it. The push
     starts .github/workflows/release.yml, which builds MacosUtils.app (zipped)
-    and the mutils command-line tool for osx-arm64 and osx-x64 and publishes
-    the GitHub release with the four files attached.
+    and the mutils command-line tool for osx-arm64 (Apple silicon) and publishes
+    the GitHub release with the two files attached.
 
 .EXAMPLE
     .\release.ps1 0.0.2
